@@ -1,58 +1,32 @@
-# 👋 Hi, I'm Norayr (S0N59)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Norayr Kostanyan, software engineer: automation, infrastructure and connected devices" width="100%">
+</picture>
 
-💻 Software Engineer with hands-on experience in building real-world systems, services, and automation tools.  
-🧠 I focus on solving practical problems, often in constrained or production environments.
+I build services, bots and automation tools that have to work outside a demo: on real networks, real hardware and real servers. Based in Armenia, with a systems programming foundation in C from [42 Yerevan](https://42yerevan.am/en).
 
----
+**[Message me on Telegram](https://t.me/kostanyan59)** · [Browse my repositories](https://github.com/Noro59?tab=repositories)
 
-## 🧠 Professional Experience (Non-Public)
+## Selected projects
 
-### ☁️ Cloud macOS Hosting Platform
-Designed and implemented an alternative cloud-based macOS service comparable to commercial solutions such as MacinCloud (Managed model).
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[My PC Admin Panel](https://github.com/Noro59/My-PC-Admin-Panel)** | Controls a PC remotely through Telegram: power, apps, scripts and system status, over an AES-256-GCM encrypted connection | TypeScript, Node.js, WebSocket |
+| **[Camera](https://github.com/Noro59/Camera)** | Finds ONVIF cameras on the local network and configures credentials, time and video streams automatically | Python, ONVIF |
+| **[TokenNotifyX](https://github.com/Noro59/TokenNotifyX)** | Sends a Telegram alert when a cryptocurrency moves past your threshold within a chosen time window | JavaScript, Node.js, Docker |
+| **[LoRa Network](https://github.com/Noro59/LoRa-Network)** | Links two ESP32 boards over 433 MHz radio, with deep sleep between transmissions to save power | C++, ESP32, SX1278 |
+| **[Telegram Emoji ID](https://github.com/Noro59/Telegram-Emoji-ID)** | Gives bot developers the ID of any custom Telegram emoji, without storing any data | Python |
+| **[42 School](https://github.com/Noro59/42-School)** | Libft, ft_printf, Get Next Line, Pipex and So_long, written from scratch | C, Make |
 
-Due to confidentiality, licensing, and security restrictions, implementation details and source code cannot be published.
+## Private work
 
-**Scope of work included:**
-- Building and maintaining a production-ready service
-- Managing macOS-based environments for remote usage
-- Supporting development-oriented workflows
-- Ensuring stability, isolation, and reliability
-- Working within real-world infrastructure and security constraints
+**Cloud macOS hosting platform.** I designed and built a managed service that gives developers remote access to macOS environments, comparable to MacinCloud. My work covered managing the environments, isolating them from each other, and keeping the service stable in production. The source code is confidential.
 
----
+## Toolbox
 
-## 📌 Public & Private Work
-
-My public GitHub repositories represent selected tools, experiments, and utilities.
-
-A significant portion of my experience comes from private, internal, or environment-specific projects that cannot be open-sourced but reflect real production work.
-
----
-
-## 🛠️ Engineering Approach
-
-- Problem-oriented thinking over demo-only solutions
-- Working with limitations instead of idealized environments
-- Automation of repetitive and complex tasks
-- Focus on reliability, usability, and long-term maintainability
-
----
-
-## 🧰 Technical Skills
-
-- Programming: Python, JavaScript, TypeScript, Bash, C++
-- Systems & Tools: Linux, Git, Docker
-- Networking & Infrastructure fundamentals
-- Debugging and diagnostics in real environments
-
----
-
-## 🌱 Current Focus
-
-- Software engineering best practices
-- System design & automation
-- Infrastructure-aware application development
-
----
-
-📫 TELEGRAM: https://t.me/kostanyan59#
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | Python, TypeScript, JavaScript, C, C++, Bash |
+| **Backend** | Node.js, WebSocket, Telegram Bot API |
+| **Infrastructure** | Linux, macOS, Docker, Git, networking |
+| **Devices** | ESP32, LoRa, ONVIF cameras |
