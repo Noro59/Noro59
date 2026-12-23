@@ -24,10 +24,3 @@ I'm a developer from Armenia, working as an **internal infrastructure administra
 | **Infrastructure** | Linux, macOS, Docker, networking, monitoring and diagnostics |
 | **Backend** | Node.js, Express, PostgreSQL, WebSocket, Telegram Bot API |
 | **Devices** | ESP32, LoRa, ONVIF cameras |
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="My GitHub contributions per week over the last 12 months" width="100%">
-</picture>
