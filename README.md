@@ -7,8 +7,6 @@
 
 I'm a developer from Armenia, working as an **internal infrastructure administrator at Victech**. I look after the systems a company runs on, and I write software: backend services, automation tools and macOS apps.
 
-I learned systems programming in C at [42 Yerevan](https://42yerevan.am/en), and I still like knowing how things work underneath.
-
 **[Message me on Telegram](https://t.me/kostanyan59)**
 
 ## Experience
