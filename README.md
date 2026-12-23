@@ -1,32 +1,35 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Norayr Kostanyan, software engineer: automation, infrastructure and connected devices" width="100%">
+  <img src="assets/header-light.svg" alt="Norayr Kostanyan, software developer and infrastructure administrator, based in Armenia" width="100%">
 </picture>
 
-I build services, bots and automation tools that have to work outside a demo: on real networks, real hardware and real servers. Based in Armenia, with a systems programming foundation in C from [42 Yerevan](https://42yerevan.am/en).
+## About me
 
-**[Message me on Telegram](https://t.me/kostanyan59)** · [Browse my repositories](https://github.com/Noro59?tab=repositories)
+I'm a developer from Armenia, working as an **internal infrastructure administrator at Victech**. I look after the systems a company runs on, and I write software: backend services, automation tools and macOS apps.
 
-## Selected projects
+I learned systems programming in C at [42 Yerevan](https://42yerevan.am/en), and I still like knowing how things work underneath.
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[My PC Admin Panel](https://github.com/Noro59/My-PC-Admin-Panel)** | Controls a PC remotely through Telegram: power, apps, scripts and system status, over an AES-256-GCM encrypted connection | TypeScript, Node.js, WebSocket |
-| **[Camera](https://github.com/Noro59/Camera)** | Finds ONVIF cameras on the local network and configures credentials, time and video streams automatically | Python, ONVIF |
-| **[TokenNotifyX](https://github.com/Noro59/TokenNotifyX)** | Sends a Telegram alert when a cryptocurrency moves past your threshold within a chosen time window | JavaScript, Node.js, Docker |
-| **[LoRa Network](https://github.com/Noro59/LoRa-Network)** | Links two ESP32 boards over 433 MHz radio, with deep sleep between transmissions to save power | C++, ESP32, SX1278 |
-| **[Telegram Emoji ID](https://github.com/Noro59/Telegram-Emoji-ID)** | Gives bot developers the ID of any custom Telegram emoji, without storing any data | Python |
-| **[42 School](https://github.com/Noro59/42-School)** | Libft, ft_printf, Get Next Line, Pipex and So_long, written from scratch | C, Make |
+**[Message me on Telegram](https://t.me/kostanyan59)**
 
-## Private work
+## Experience
 
-**Cloud macOS hosting platform.** I designed and built a managed service that gives developers remote access to macOS environments, comparable to MacinCloud. My work covered managing the environments, isolating them from each other, and keeping the service stable in production. The source code is confidential.
+- **Infrastructure administration.** I run internal infrastructure at Victech.
+- **Cloud macOS hosting.** I designed and built a managed service that gives developers remote access to macOS environments. The source code is confidential.
+- **Open source.** I help develop and release [MetalDuck](https://github.com/Nycolazs/MetalDuck), a macOS app.
+- **Automation and devices.** I've built Telegram bots, remote PC control, automatic IP camera setup and low-power radio links between microcontrollers.
 
-## Toolbox
+## Skills
 
 | Area | Tools |
 | :-- | :-- |
-| **Languages** | Python, TypeScript, JavaScript, C, C++, Bash |
-| **Backend** | Node.js, WebSocket, Telegram Bot API |
-| **Infrastructure** | Linux, macOS, Docker, Git, networking |
+| **Languages** | Python, TypeScript, JavaScript, Swift, C, C++, Bash |
+| **Infrastructure** | Linux, macOS, Docker, networking, monitoring and diagnostics |
+| **Backend** | Node.js, Express, PostgreSQL, WebSocket, Telegram Bot API |
 | **Devices** | ESP32, LoRa, ONVIF cameras |
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="My GitHub contributions per week over the last 12 months" width="100%">
+</picture>
